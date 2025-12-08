@@ -1,0 +1,8 @@
+2,Maria,Gomez,5
+3,Carlos,Lopez,8
+2,Maria,Gomez,5
+3,Carlos,Lopez,8
+2,Maria,Gomez,5
+3,Carlos,Lopez,8
+2,Maria,Gomez,5
+3,Carlos,Lopez,8
